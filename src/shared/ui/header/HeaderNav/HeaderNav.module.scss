@@ -1,0 +1,2 @@
+.nav { display: flex; align-items: center; gap: clamp(16px,2.4vw,34px); }.nav a { color: #344258; text-decoration: none; font: 600 13px Arial,sans-serif; transition: color .2s; white-space: nowrap; }.nav a:hover { color: #1769d2; }
+@media(max-width:760px) { .nav { order: 3; width: 100%; overflow-x: auto; padding: 8px 0 2px; gap: 22px; }.nav a { font-size: 12px; } }
