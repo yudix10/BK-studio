@@ -5,8 +5,8 @@ function App() {
   return (
     <>
       <Header />
-      <main style={{ minHeight: '60vh' }}>
-        {/* Здесь позже будет содержимое сайта */}
+      <main>
+        {/* Содержимое сайта */}
       </main>
       <Footer />
     </>
