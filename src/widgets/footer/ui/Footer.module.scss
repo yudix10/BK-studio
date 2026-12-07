@@ -1,9 +1,8 @@
-
 .footer {
   position: relative;
   width: 100%;
-  min-height: 495px;
-  padding: 72px 0 55px;
+  min-height: 0;
+  padding: 50px 0 40px;
   background: #142b48;
   color: #ffffff;
   font-family: Arial, Helvetica, sans-serif;
@@ -28,9 +27,9 @@
 
 .logo {
   display: block;
-  width: 380px;
+  width: 340px;
   max-width: 100%;
-  margin-bottom: 110px;
+  margin-bottom: 80px;
 
   img {
     display: block;
@@ -44,7 +43,6 @@
   position: fixed;
   left: 30px;
   bottom: 30px;
-  right: auto;
   z-index: 99999;
 
   width: 48px;
@@ -56,19 +54,17 @@
   justify-content: center;
 
   border: none;
-  border-radius: 50%;
+  border-radius: 8px;
   background: #103fae;
   cursor: pointer;
+  transition: background 0.2s;
 
   img {
     display: block;
     width: 18px;
     height: 15px;
-    margin: 0;
-    padding: 0;
     object-fit: contain;
     transform: rotate(-90deg);
-    flex-shrink: 0;
   }
 
   &:hover {
@@ -240,26 +236,6 @@
 }
 
 /* BACK TO TOP */
-
-.toTop {
-  position: absolute;
-  left: 38px;
-  bottom: 39px;
-  width: 62px;
-  height: 62px;
-  border: none;
-  border-radius: 8px;
-  background: #073cb3;
-  color: #ffffff;
-  font-size: 43px;
-  line-height: 1;
-  cursor: pointer;
-  transition: background 0.2s;
-
-  &:hover {
-    background: #0754df;
-  }
-}
 
 /* TABLET */
 
