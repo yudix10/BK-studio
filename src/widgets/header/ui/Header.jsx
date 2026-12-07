@@ -1,9 +1,10 @@
+
 import logo from '../../../assets/image/logo.svg';
 import search from '../../../assets/image/find.svg';
 import favorites from '../../../assets/image/favorites.svg';
 import cart from '../../../assets/image/cart.svg';
-import phone from '../../../assets/image/phone.png';
-import support from '../../../assets/image/support.png';
+import phone from '../../../assets/image/phone.svg';
+import support from '../../../assets/image/support.svg';
 import styles from './Header.module.scss';
 
 const links = [
@@ -16,45 +17,6 @@ const links = [
   ['Новости', '#news'],
   ['Контакты', '#contacts'],
 ];
-
-function SearchIcon() {
-  return (
-    <a href="/" className={styles.search}>
-      <img src={search} alt="search" />
-    </a>
-  );
-}
-
-function HeartIcon() {
-  return (
-    <a href="/" className={styles.heart}>
-      <img src={favorites} alt="heart" />
-    </a>
-  );
-}
-function CartIcon() {
-  return (
-    <a href="/" className={styles.cart}>
-      <img src={cart} alt="heart" />
-    </a>
-  );
-}
-
-function PhoneIcon() {
-  return (
-    <a href="/" className={styles.phone}>
-      <img src={phone} alt="phone" />
-    </a>
-  );
-}
-
-function SupportIcon() {
-  return (
-    <a href="/" className={styles.support}>
-      <img src={support} alt="support" />
-    </a>
-  );
-}
 
 function Header() {
   return (
@@ -77,58 +39,36 @@ function Header() {
         </nav>
 
         <div className={styles.contacts}>
-          <a href="tel:88001002356">
-            <PhoneIcon />
+          <a href="tel:+78001002369">
+            <img src={phone} alt="" />
             <span>
-              <b>Отдел продаж:</b> 8 (800) 100-23-56
+              <b>Отдел продаж:</b> 8 (800) 100-23-69
             </span>
           </a>
 
-          <a href="tel:88312746356">
-            <SupportIcon />
+          <a href="tel:+78312746369">
+            <img src={support} alt="" />
             <span>
-              <b>Служба поддержки:</b> 8 (831) 274-63-56
+              <b>Служба поддержки:</b> 8 (831) 274-63-69
             </span>
           </a>
         </div>
 
         <div className={styles.actions}>
           <a href="#search" className={styles.action}>
-            <SearchIcon />
+            <img src={search} alt="" />
             <small>Поиск</small>
           </a>
 
           <a href="#favorites" className={styles.action}>
-            <HeartIcon />
+            <img src={favorites} alt="" />
             <small>Избранное</small>
           </a>
 
           <a href="#cart" className={styles.action}>
-            <CartIcon />
-            <small>корзина</small>
-
-          {/* Счетчик */}
-          {/* <circle cx="9" cy="20" r="1.5" fill="currentColor" />
-          <circle cx="18" cy="20" r="1.5" fill="currentColor" />
-          <span className={styles.cartCount}>1</span> */}
-
+            <img src={cart} alt="" />
+            <small>Корзина</small>
           </a>
-
-          {/* <a href="#cart" className={styles.cartIcon}>
-            <svg viewBox="0 0 24 24" fill="none">
-              <path
-                d="M3 4h2l2.2 12h11.5l2-9H6"
-                stroke="currentColor"
-                strokeWidth="1.5"
-                strokeLinecap="round"
-                strokeLinejoin="round"
-              />
-              <circle cx="9" cy="20" r="1.5" fill="currentColor" />
-              <circle cx="18" cy="20" r="1.5" fill="currentColor" />
-            </svg>
-            <span className={styles.cartCount}>1</span>
-          </a> */}
-
 
           <a href="#catalog" className={styles.catalogButton}>
             Каталог оборудования

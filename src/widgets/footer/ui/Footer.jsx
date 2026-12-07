@@ -115,13 +115,12 @@ function Footer() {
       </div>
 
       <button
+        type="button"
         className={styles.toTop}
         aria-label="Наверх"
         onClick={() => window.scrollTo({ top: 0, behavior: 'smooth' })}
       >
-        <a href="/" className={styles.arrow}>
-            <img src={arrow} alt="arrow up" />
-        </a>
+        <img src={arrow} alt="" />
       </button>
     </footer>
   );
