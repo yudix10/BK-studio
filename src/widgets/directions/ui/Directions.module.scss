@@ -1,0 +1,154 @@
+
+.directions {
+  width: 100%;
+  padding: 100px 0;
+  background: #ffffff;
+  color: #142b48;
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+.container {
+  width: min(100% - 80px, 1450px);
+  margin: 0 auto;
+}
+
+.heading {
+  max-width: 760px;
+  margin-bottom: 48px;
+}
+
+.eyebrow {
+  display: block;
+  margin-bottom: 16px;
+  color: #1749b5;
+  font-size: 12px;
+  font-weight: 700;
+  letter-spacing: 2px;
+}
+
+.heading h2 {
+  margin: 0;
+  font-size: clamp(30px, 4vw, 46px);
+  font-weight: 800;
+  line-height: 1.15;
+}
+
+.heading p {
+  margin: 18px 0 0;
+  color: #66758a;
+  font-size: 17px;
+  line-height: 1.6;
+}
+
+.grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 18px;
+}
+
+.card {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  min-height: 245px;
+  padding: 28px;
+  overflow: hidden;
+  border: 1px solid #e1e7ef;
+  background: #f5f7fa;
+  transition:
+    background 0.3s ease,
+    border-color 0.3s ease,
+    transform 0.3s ease;
+}
+
+.card:hover {
+  transform: translateY(-5px);
+  border-color: #1749b5;
+  background: #eaf1fc;
+}
+
+.number {
+  color: #1749b5;
+  font-size: 14px;
+  font-weight: 700;
+}
+
+.cardContent {
+  max-width: 340px;
+  margin-top: 40px;
+}
+
+.cardContent h3 {
+  margin: 0;
+  color: #142b48;
+  font-size: 21px;
+  font-weight: 800;
+  line-height: 1.25;
+}
+
+.cardContent p {
+  margin: 14px 0 0;
+  color: #66758a;
+  font-size: 14px;
+  line-height: 1.6;
+}
+
+.arrow {
+  position: absolute;
+  right: 27px;
+  bottom: 25px;
+  color: #1749b5;
+  font-size: 24px;
+  transition: transform 0.3s ease;
+}
+
+.card:hover .arrow {
+  transform: translate(4px, -4px);
+}
+
+@media (max-width: 1000px) {
+  .grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+@media (max-width: 600px) {
+  .directions {
+    padding: 65px 0;
+  }
+
+  .container {
+    width: calc(100% - 36px);
+  }
+
+  .heading {
+    margin-bottom: 30px;
+  }
+
+  .heading h2 {
+    font-size: 29px;
+  }
+
+  .heading p {
+    font-size: 15px;
+  }
+
+  .grid {
+    grid-template-columns: 1fr;
+    gap: 12px;
+  }
+
+  .card {
+    min-height: 190px;
+    padding: 23px;
+  }
+
+  .cardContent {
+    margin-top: 28px;
+  }
+
+  .cardContent h3 {
+    font-size: 19px;
+  }
+}
