@@ -1,0 +1,291 @@
+.home {
+  width: 100%;
+}
+
+.hero {
+  position: relative;
+  display: flex;
+  align-items: center;
+  width: 100%;
+  min-height: 570px;
+  padding: 80px clamp(30px, 8vw, 150px);
+  overflow: hidden;
+  color: #ffffff;
+  background: #142b48;
+}
+
+.heroContent {
+  position: relative;
+  z-index: 1;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  width: 100%;
+  max-width: 1100px;
+  min-height: 390px;
+  margin: 0 auto;
+  text-align: center;
+}
+
+.label {
+  margin-bottom: 24px;
+  color: #ffc928;
+  font-size: 13px;
+  font-weight: 700;
+  letter-spacing: 3px;
+  text-transform: uppercase;
+}
+
+.title {
+  display: flex;
+  flex-direction: column;
+  align-items: left;
+  justify-content: left;
+  gap: 8px;
+  width: 100%;
+  min-height: 152px;
+  margin: 0;
+  color: #ffffff;
+  font-size: clamp(24px, 5vw, 50px);
+  font-weight: 700;
+  line-height: 1.08;
+  letter-spacing: -1px;
+  text-transform: uppercase;
+  text-align: left;
+}
+
+.title span {
+  display: block;
+}
+
+.description {
+  display: flex;
+  align-items: left;
+  justify-content: left;
+  width: 100%;
+  min-height: 116px;
+  margin: 20px 0 0;
+  color: #d5deeb;
+  font-size: 18px;
+  line-height: 1.65;
+  text-align: left;
+}
+
+.button {
+  align-self: flex-start;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 25px;
+  gap: 28px;
+  min-width: 190px;
+  min-height: 54px;
+  margin-top: 28px;
+  padding: 16px 22px;
+  color: #142b48;
+  background: #ffc928;
+  font-size: 15px;
+  font-weight: 700;
+  text-decoration: none;
+  transition: background 0.2s ease;
+}
+
+.button:hover {
+  background: #ffda62;
+}
+
+.button span {
+  font-size: 22px;
+  line-height: 1;
+}
+
+.slideControls {
+  position: absolute;
+  right: clamp(30px, 8vw, 150px);
+  bottom: 45px;
+  display: flex;
+  align-items: center;
+  gap: 22px;
+}
+
+.arrow1 {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 42px;
+  height: 42px;
+  border: 1px solid rgba(255, 255, 255, 0.45);
+  border-radius: 25px;
+  color: #ffffff;
+  background: transparent;
+  font-size: 22px;
+  cursor: pointer;
+  transition: background 0.2s ease;
+  transform: rotate(-180deg);
+}
+
+.arrow2 {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 42px;
+  height: 42px;
+  border: 1px solid rgba(255, 255, 255, 0.45);
+  border-radius: 25px;
+  color: #ffffff;
+  background: transparent;
+  font-size: 22px;
+  cursor: pointer;
+  transition: background 0.2s ease;
+}
+
+.arrow:hover {
+  background: rgba(255, 255, 255, 0.12);
+}
+
+.dots {
+  display: flex;
+  align-items: center;
+  gap: 9px;
+}
+
+.dot {
+  width: 8px;
+  height: 8px;
+  padding: 0;
+  border: 0;
+  border-radius: 50%;
+  background: rgba(255, 255, 255, 0.4);
+  cursor: pointer;
+}
+
+.activeDot {
+  width: 24px;
+  border-radius: 10px;
+  background: #ffc928;
+}
+
+.slideNumber {
+  position: absolute;
+  right: clamp(30px, 8vw, 150px);
+  top: 45px;
+  color: #ffc928;
+  font-size: 15px;
+  font-weight: 700;
+}
+
+.slideNumber span {
+  color: rgba(255, 255, 255, 0.5);
+}
+
+/* Плавное появление контента */
+.heroContent {
+  animation: slideFade 0.45s ease both;
+}
+
+@keyframes slideFade {
+  from {
+    opacity: 0;
+    transform: translateY(14px);
+  }
+
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* Плавность стрелок */
+.arrow {
+  transition:
+    background 0.25s ease,
+    transform 0.25s ease,
+    border-color 0.25s ease;
+}
+
+.arrow:hover {
+  transform: scale(1.08);
+}
+
+.arrow:active {
+  transform: scale(0.94);
+}
+
+/* Плавность индикаторов */
+.dot {
+  transition:
+    width 0.3s ease,
+    background 0.3s ease,
+    transform 0.3s ease;
+}
+
+@media (max-width: 768px) {
+  .hero {
+    min-height: 590px;
+    align-items: center;
+    justify-content: center;
+    padding: 80px 24px 110px;
+  }
+
+  .heroContent {
+    min-height: 390px;
+  }
+
+  .label {
+    margin-bottom: 20px;
+    font-size: 11px;
+  }
+
+  .title {
+    min-height: 130px;
+    gap: 7px;
+    font-size: clamp(30px, 8vw, 48px);
+    letter-spacing: -0.8px;
+    overflow-wrap: anywhere;
+  }
+
+  .description {
+    min-height: 116px;
+    margin-top: 20px;
+    font-size: 16px;
+    line-height: 1.55;
+  }
+
+  .button {
+    margin-top: 24px;
+  }
+
+  .slideControls {
+    right: 24px;
+    bottom: 30px;
+    left: 24px;
+    justify-content: space-between;
+  }
+
+  .slideNumber {
+    top: 35px;
+    right: 24px;
+  }
+}
+
+@media (max-width: 380px) {
+  .hero {
+    min-height: 560px;
+    padding-right: 18px;
+    padding-left: 18px;
+  }
+
+  .title {
+    font-size: 29px;
+  }
+
+  .description {
+    font-size: 14px;
+  }
+
+  .slideControls {
+    right: 18px;
+    left: 18px;
+  }
+}

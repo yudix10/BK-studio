@@ -1,0 +1,129 @@
+import { useEffect, useState } from 'react';
+import styles from './Home.module.scss';
+import arrow from '../../../assets/image/arrow.svg';
+
+const slides = [
+  {
+    firstLine: 'ЦЕНТРЫ',
+    secondLine: 'ТЕХНИЧЕСКОГО ОБУЧЕНИЯ',
+    description: (
+      <>
+        Разработаем и произведем интерактивные
+        <br />
+        тренажеры на статической или
+        <br />
+        динамической платформе.
+      </>
+    ),
+  },
+  {
+    firstLine: 'УЧЕБНО-ТРЕНАЖЕРНЫЕ',
+    secondLine: 'КОМПЛЕКСЫ',
+    description: (
+      <>
+        Обучающие системы предназначены
+        <br />
+        для автоматизации процесса обучения
+        <br />
+        и контроля знаний технологического
+        <br />
+        персонала.
+      </>
+    ),
+  },
+  {
+    firstLine: 'ИНТЕРАКТИВНЫЕ',
+    secondLine: 'ТРЕНАЖЕРЫ',
+    description: (
+      <>
+        Разработаем и произведем
+        <br />
+        интерактивные тренажеры на
+        <br />
+        статической или динамической
+        <br />
+        платформе.
+      </>
+    ),
+  },
+];
+
+export default function Home() {
+  const [activeSlide, setActiveSlide] = useState(0);
+
+  useEffect(() => {
+    const interval = setInterval(() => {
+      setActiveSlide((current) => (current + 1) % slides.length);
+    }, 6000);
+
+    return () => clearInterval(interval);
+  }, []);
+
+  const changeSlide = (direction) => {
+    setActiveSlide(
+      (current) => (current + direction + slides.length) % slides.length,
+    );
+  };
+
+  const slide = slides[activeSlide];
+
+  return (
+    <main className={styles.home}>
+      <section className={styles.hero}>
+        <div key={activeSlide} className={styles.heroContent}>
+
+          <h1 className={styles.title}>
+            <span>{slide.firstLine}</span>
+            <span>{slide.secondLine}</span>
+          </h1>
+
+          <p className={styles.description}>{slide.description}</p>
+
+          <a className={styles.button} href="#catalog">
+            Подробнее
+            <span aria-hidden="true">→</span>
+          </a>
+        </div>
+
+        <div className={styles.slideControls}>
+          <button
+            className={styles.arrow1}
+            type="button"
+            onClick={() => changeSlide(-1)}
+            aria-label="Предыдущий слайд"
+          >
+            <img src={arrow} alt="" />
+          </button>
+
+          <div className={styles.dots}>
+            {slides.map((item, index) => (
+              <button
+                key={item.firstLine}
+                type="button"
+                className={`${styles.dot} ${
+                  activeSlide === index ? styles.activeDot : ''
+                }`}
+                onClick={() => setActiveSlide(index)}
+                aria-label={`Слайд ${index + 1}`}
+                aria-current={activeSlide === index ? 'true' : undefined}
+              />
+            ))}
+          </div>
+
+          <button
+            className={styles.arrow2}
+            type="button"
+            onClick={() => changeSlide(1)}
+            aria-label="Следующий слайд"
+          >
+            <img src={arrow} alt="" />
+          </button>
+        </div>
+
+        <div className={styles.slideNumber}>
+          {activeSlide + 1} <span>- {slides.length}</span>
+        </div>
+      </section>
+    </main>
+  );
+}
