@@ -2,9 +2,13 @@ import { useEffect, useState } from 'react';
 import styles from './Home.module.scss';
 import arrow from '../../../assets/image/arrow.svg';
 import arrowBlack from '../../../assets/image/arrow-black.svg';
+import slide1 from '../../../assets/image/1.png';
+import slide2 from '../../../assets/image/2.png';
+import slide3 from '../../../assets/image/3.png';
 
 const slides = [
   {
+    image: slide1,
     firstLine: 'ЦЕНТРЫ',
     secondLine: 'ТЕХНИЧЕСКОГО ОБУЧЕНИЯ',
     description: (
@@ -18,6 +22,7 @@ const slides = [
     ),
   },
   {
+    image: slide2,
     firstLine: 'УЧЕБНО-ТРЕНАЖЕРНЫЕ',
     secondLine: 'КОМПЛЕКСЫ',
     description: (
@@ -33,6 +38,7 @@ const slides = [
     ),
   },
   {
+    image: slide3,
     firstLine: 'ИНТЕРАКТИВНЫЕ',
     secondLine: 'ТРЕНАЖЕРЫ',
     description: (
@@ -68,11 +74,21 @@ export default function Home() {
 
   const slide = slides[activeSlide];
 
-  return (
-    <main className={styles.home}>
-      <section className={styles.hero}>
-        <div key={activeSlide} className={styles.heroContent}>
+  
+return (
+  <main className={styles.home}>
+    <section className={styles.hero}>
+      <img
+        key={activeSlide}
+        className={styles.heroImage}
+        src={slide.image}
+        alt="Учебное оборудование"
+      />
 
+      <div className={styles.heroOverlay}></div>
+
+      <div key={activeSlide} className={styles.heroLayout}>
+        <div className={styles.heroContent}>
           <h1 className={styles.title}>
             <span>{slide.firstLine}</span>
             <span>{slide.secondLine}</span>
@@ -82,53 +98,52 @@ export default function Home() {
 
           <a className={styles.button} href="#catalog">
             Подробнее
-            <span aria-hidden="true"
-            className={styles.promoLink}>
-                <img src={arrowBlack} alt="" />
+            <span aria-hidden="true" className={styles.promoLink}>
+              <img src={arrowBlack} alt="" />
             </span>
-            
           </a>
         </div>
+      </div>
 
-        <div className={styles.slideControls}>
-          <button
-            className={styles.arrow1}
-            type="button"
-            onClick={() => changeSlide(-1)}
-            aria-label="Предыдущий слайд"
-          >
-            <img src={arrow} alt="" />
-          </button>
+      <div className={styles.slideControls}>
+        <button
+          className={styles.arrow1}
+          type="button"
+          onClick={() => changeSlide(-1)}
+          aria-label="Предыдущий слайд"
+        >
+          <img src={arrow} alt="" />
+        </button>
 
-          <div className={styles.dots}>
-            {slides.map((item, index) => (
-              <button
-                key={item.firstLine}
-                type="button"
-                className={`${styles.dot} ${
-                  activeSlide === index ? styles.activeDot : ''
-                }`}
-                onClick={() => setActiveSlide(index)}
-                aria-label={`Слайд ${index + 1}`}
-                aria-current={activeSlide === index ? 'true' : undefined}
-              />
-            ))}
-          </div>
-
-          <button
-            className={styles.arrow2}
-            type="button"
-            onClick={() => changeSlide(1)}
-            aria-label="Следующий слайд"
-          >
-            <img src={arrow} alt="" />
-          </button>
+        <div className={styles.dots}>
+          {slides.map((item, index) => (
+            <button
+              key={item.firstLine}
+              type="button"
+              className={`${styles.dot} ${
+                activeSlide === index ? styles.activeDot : ''
+              }`}
+              onClick={() => setActiveSlide(index)}
+              aria-label={`Слайд ${index + 1}`}
+              aria-current={activeSlide === index ? 'true' : undefined}
+            />
+          ))}
         </div>
 
-        <div className={styles.slideNumber}>
-          {activeSlide + 1} <span>- {slides.length}</span>
-        </div>
-      </section>
-    </main>
-  );
+        <button
+          className={styles.arrow2}
+          type="button"
+          onClick={() => changeSlide(1)}
+          aria-label="Следующий слайд"
+        >
+          <img src={arrow} alt="" />
+        </button>
+      </div>
+
+      <div className={styles.slideNumber}>
+        {activeSlide + 1} <span>- {slides.length}</span>
+      </div>
+    </section>
+  </main>
+);
 }
