@@ -45,23 +45,12 @@ function Header() {
             </span>
           </a>
 
-          <a href="tel:+78312746369">
-            <img src={support} alt="" />
-            <span>
-              <b>Служба поддержки:</b> 8 (831) 274-63-69
-            </span>
-          </a>
         </div>
 
         <div className={styles.actions}>
           <a href="#search" className={styles.action}>
             <img src={search} alt="" />
             <small>Поиск</small>
-          </a>
-
-          <a href="#favorites" className={styles.action}>
-            <img src={favorites} alt="" />
-            <small>Избранное</small>
           </a>
 
           <a href="#cart" className={styles.action}>

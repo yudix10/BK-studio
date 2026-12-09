@@ -57,7 +57,6 @@ function Footer() {
             <a className={styles.phone} href="tel:88001002369">
               8 (800) 100-23-69
             </a>
-            <small>(звонок бесплатный)</small>
           </div>
 
           <div className={styles.contactBlock}>
