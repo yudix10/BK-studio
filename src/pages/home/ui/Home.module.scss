@@ -103,6 +103,7 @@
 .slideControls {
   position: absolute;
   right: clamp(30px, 8vw, 150px);
+  height: clamp(30px, 7vw, 150px);
   bottom: 45px;
   display: flex;
   align-items: center;
@@ -138,6 +139,18 @@
   font-size: 22px;
   cursor: pointer;
   transition: background 0.2s ease;
+}
+.arrow3 {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 42px;
+  height: 42px;
+  background: transparent;
+  font-size: 22px;
+  cursor: pointer;
+  transition: background 0.2s ease;
+  transform: rotate(360deg);
 }
 
 .arrow:hover {

@@ -1,4 +1,3 @@
-
 import styles from './Directions.module.scss';
 
 const directions = [

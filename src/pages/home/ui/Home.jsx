@@ -1,6 +1,7 @@
 import { useEffect, useState } from 'react';
 import styles from './Home.module.scss';
 import arrow from '../../../assets/image/arrow.svg';
+import arrowBlack from '../../../assets/image/arrow-black.svg';
 
 const slides = [
   {
@@ -81,7 +82,11 @@ export default function Home() {
 
           <a className={styles.button} href="#catalog">
             Подробнее
-            <span aria-hidden="true">→</span>
+            <span aria-hidden="true"
+            className={styles.promoLink}>
+                <img src={arrowBlack} alt="" />
+            </span>
+            
           </a>
         </div>
 

@@ -1,4 +1,3 @@
-
 import logo from '../../../assets/image/logo.svg';
 import search from '../../../assets/image/find.svg';
 import favorites from '../../../assets/image/favorites.svg';
