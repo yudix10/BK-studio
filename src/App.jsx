@@ -4,6 +4,7 @@ import Home from './pages/home/ui/Home';
 import Advantages from './widgets/advantages/ui/Advantages';
 import Certificates from './widgets/certificates/ui/Certificates';
 import Directions from './widgets/directions/ui/Directions';
+import Consultation from './widgets/consultation/ui/Consultation';
 
 function App() {
   return (
@@ -13,6 +14,7 @@ function App() {
       <Advantages />
       <Certificates />
       <Directions />
+      <Consultation />
       <Footer />
     </>
   );
