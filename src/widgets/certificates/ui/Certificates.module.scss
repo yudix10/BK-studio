@@ -1,0 +1,72 @@
+.certificates {
+  width: 100%;
+  padding: 20px 0;
+  background: #ffffff;
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+.container {
+  width: min(calc(100% - 80px), 1450px);
+  margin: 0 auto;
+}
+
+.grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 20px;
+}
+
+.card {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  min-height: 220px;
+  padding: 20px 30px;
+  border-radius: 10px;
+  background: #ffffff;
+  box-shadow: 0 2px 14px rgba(0, 0, 0, 0.12);
+  text-align: center;
+}
+
+.card img {
+  display: block;
+  width: auto;
+  max-width: 220px;
+  height: 85px;
+  object-fit: contain;
+  margin-bottom: 12px;
+}
+
+.card p {
+  max-width: 540px;
+  margin: 0;
+  color: #000000;
+  font-size: 18px;
+  font-weight: 700;
+  line-height: 1.5;
+}
+
+@media (max-width: 700px) {
+  .certificates {
+    padding: 45px 0;
+  }
+
+  .container {
+    width: calc(100% - 36px);
+  }
+
+  .grid {
+    grid-template-columns: 1fr;
+    gap: 16px;
+  }
+
+  .card {
+    min-height: 200px;
+    padding: 20px;
+  }
+
+  .card p {
+    font-size: 15px;
+  }
+}

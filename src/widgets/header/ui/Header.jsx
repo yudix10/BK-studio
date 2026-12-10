@@ -1,9 +1,7 @@
 import logo from '../../../assets/image/logo.svg';
 import search from '../../../assets/image/find.svg';
-import favorites from '../../../assets/image/favorites.svg';
 import cart from '../../../assets/image/cart.svg';
 import phone from '../../../assets/image/phone.svg';
-import support from '../../../assets/image/support.svg';
 import styles from './Header.module.scss';
 
 const links = [
