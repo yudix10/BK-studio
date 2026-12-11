@@ -6,6 +6,7 @@ import Certificates from './widgets/certificates/ui/Certificates';
 import Directions from './widgets/directions/ui/Directions';
 import Consultation from './widgets/consultation/ui/Consultation';
 import Stats from './widgets/stats/ui/Stats';
+import DevelopmentOrder from './widgets/development-order/ui/DevelopmentOrder';
 
 function App() {
   return (
@@ -17,6 +18,7 @@ function App() {
       <Directions />
       <Consultation />
       <Stats />
+      <DevelopmentOrder/>
       <Footer />
     </>
   );

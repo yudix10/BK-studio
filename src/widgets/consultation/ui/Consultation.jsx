@@ -1,5 +1,6 @@
 import { useState } from 'react';
 import styles from './Consultation.module.scss';
+import ArDown from '../../../assets/image/arrow-down.svg';
 
 const countries = [
   { name: 'Россия', flag: 'ru', code: '+7' },
@@ -57,7 +58,9 @@ export default function Consultation() {
                   aria-expanded={isCountryOpen}
                 >
                   <span className={`fi fi-${country.flag}`} />
-                  <span className={styles.countryArrow}>▾</span>
+                  <span className={styles.countryArrow}>
+                    <img src={ArDown} alt="" />
+                  </span>
                 </button>
 
                 {isCountryOpen && (

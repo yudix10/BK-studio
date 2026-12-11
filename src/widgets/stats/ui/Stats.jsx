@@ -1,4 +1,3 @@
-
 import styles from './Stats.module.scss';
 
 const statistics = [
