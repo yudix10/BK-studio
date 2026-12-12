@@ -196,6 +196,7 @@
 
   border: none;
   background: #fff;
+  color: #333333;
   text-align: left;
   cursor: pointer;
 
@@ -208,6 +209,7 @@
   width: 24px;
   height: 17px;
   flex-shrink: 0;
+  box-shadow: 2px 2px 15px rgba(0, 0, 0, 0.5);
 }
 
 .optionCode {
