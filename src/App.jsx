@@ -8,6 +8,7 @@ import Consultation from './widgets/consultation/ui/Consultation';
 import Stats from './widgets/stats/ui/Stats';
 import DevelopmentOrder from './widgets/development-order/ui/DevelopmentOrder';
 import HeroSlider from './pages/heroslider/ui/HeroSlider';
+import CompanyHistory from './widgets/company-history/ui/CompanyHistory';
 
 function App() {
   return (
@@ -21,6 +22,7 @@ function App() {
       <HeroSlider />
       <Stats />
       <DevelopmentOrder/>
+      <CompanyHistory />
       <Footer />
     </>
   );
