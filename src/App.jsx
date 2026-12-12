@@ -7,6 +7,7 @@ import Directions from './widgets/directions/ui/Directions';
 import Consultation from './widgets/consultation/ui/Consultation';
 import Stats from './widgets/stats/ui/Stats';
 import DevelopmentOrder from './widgets/development-order/ui/DevelopmentOrder';
+import HeroSlider from './pages/heroslider/ui/HeroSlider';
 
 function App() {
   return (
@@ -17,6 +18,7 @@ function App() {
       <Certificates />
       <Directions />
       <Consultation />
+      <HeroSlider />
       <Stats />
       <DevelopmentOrder/>
       <Footer />
