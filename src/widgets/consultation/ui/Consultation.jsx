@@ -1,5 +1,6 @@
 import { useState } from 'react';
 import styles from './Consultation.module.scss';
+import backgroundImage from '../../../assets/image/deploment-order.jpg';
 import ArDown from '../../../assets/image/arrow-down.svg';
 
 const countries = [
@@ -34,11 +35,8 @@ export default function Consultation() {
   };
 
   return (
-    <section className={styles.consultation}>
+      <section className={styles.consultation} style={{ backgroundImage: `url(${backgroundImage})` }}>
       <div className={styles.container}>
-        <a href="#catalog" className={styles.catalogButton}>
-          КАТАЛОГ ОБОРУДОВАНИЯ
-        </a>
 
         <h2 className={styles.title}>
           Заказать консультацию
