@@ -10,7 +10,6 @@ const links = [
   ['Индивидуальный проект', '#individual'],
   ['О компании', '#about'],
   ['Отзывы', '#reviews'],
-  ['Новости', '#news'],
 ];
 
 function Footer() {

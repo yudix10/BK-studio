@@ -1,5 +1,8 @@
+import { HashRouter, Routes, Route } from 'react-router-dom';
+
 import Header from './widgets/header/ui/Header';
 import Footer from './widgets/footer/ui/Footer';
+
 import Home from './pages/home/ui/Home';
 import Advantages from './widgets/advantages/ui/Advantages';
 import Certificates from './widgets/certificates/ui/Certificates';
@@ -9,11 +12,11 @@ import Stats from './widgets/stats/ui/Stats';
 import DevelopmentOrder from './widgets/development-order/ui/DevelopmentOrder';
 import HeroSlider from './pages/heroslider/ui/HeroSlider';
 import CompanyHistory from './widgets/company-history/ui/CompanyHistory';
+import Contacts from './pages/contacts/ui/Contacts';
 
-function App() {
+function HomePage() {
   return (
     <>
-      <Header />
       <Home />
       <Advantages />
       <Certificates />
@@ -21,10 +24,24 @@ function App() {
       <Consultation />
       <HeroSlider />
       <Stats />
-      <DevelopmentOrder/>
+      <DevelopmentOrder />
       <CompanyHistory />
-      <Footer />
     </>
+  );
+}
+
+function App() {
+  return (
+    <HashRouter>
+      <Header />
+
+      <Routes>
+        <Route path="/" element={<HomePage />} />
+        <Route path="/contacts" element={<Contacts />} />
+      </Routes>
+
+      <Footer />
+    </HashRouter>
   );
 }
 

@@ -1,5 +1,3 @@
-// import logo from '../../../assets/image/header_footer/logo_1_header.svg';
-// import logo1 from '../../../assets/image/header_footer/logo_2_header.svg';
 import logo from '../../../assets/image/header_footer/gorizontalnaya_komponovka_cherny.svg';
 import search from '../../../assets/image/header_footer/find.svg';
 import cart from '../../../assets/image/header_footer/cart.svg';
@@ -10,11 +8,10 @@ const links = [
   ['Главная', '/'],
   ['Индивидуальный проект', '#individual'],
   ['О компании', '#about'],
-  ['Вакансии', '#vacancies'],
+  ['Вакансии', 'https://nn.hh.ru/employer/1252212?tab=DESCRIPTION'],
   ['Отзывы', '#reviews'],
   ['Благодарности', '#thanks'],
-  ['Новости', '#news'],
-  ['Контакты', '#contacts'],
+  ['Контакты', '/#/contacts'],
 ];
 
 function Header() {
@@ -31,6 +28,8 @@ function Header() {
               href={href}
               key={title}
               className={index === 0 ? styles.active : ''}
+              target={title === 'Вакансии' ? '_blank' : undefined}
+              rel={title === 'Вакансии' ? 'noopener noreferrer' : undefined}
             >
               {title}
             </a>
@@ -41,10 +40,9 @@ function Header() {
           <a href="tel:+78001002369">
             <img src={phone} alt="" />
             <span>
-              <b>Отдел продаж:</b> 8 (800) 100-23-69
+              <b>Отдел продаж:</b> +7(800)100-23-69
             </span>
           </a>
-
         </div>
 
         <div className={styles.actions}>
